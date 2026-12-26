@@ -1,0 +1,18 @@
+# 编译产物
+out/
+*.class
+
+# IDE 配置
+.idea/
+*.iml
+.vscode/
+
+# 本地运行数据（账号、排行榜、音效设置，不上传）
+users.txt
+rankings.txt
+settings.txt
+
+# 系统与临时文件
+Thumbs.db
+Desktop.ini
+.temp/
